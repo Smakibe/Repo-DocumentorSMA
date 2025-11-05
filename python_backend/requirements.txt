@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+gitpython
+tree_sitter
+requests
+pygments
